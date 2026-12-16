@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "2.0.16",
+  "version": "2.0.17",
   "description": "A modern desktop launcher and mod manager for Vintage Story",
   "homepage": "https://getstoryforge.app/",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/LovelessCodes/StoryForge/releases/download/storyforge-v2.0.16/Story.Forge_2.0.16_x64-portable.zip",
-      "hash": "b3d3b41ea08ea7f22dad65cb24f2aacd68f4a3f863b30c075aa7b2712980b447"
+      "url": "https://github.com/LovelessCodes/StoryForge/releases/download/storyforge-v2.0.17/Story.Forge_2.0.17_x64-portable.zip",
+      "hash": "76d9e6f325ff133f27567f02b39643aa76ee27686e7baf49913cded7b9bd1477"
     }
   },
   "bin": [
